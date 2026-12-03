@@ -1,0 +1,33 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "LTP.Closed.M3_value",
+    "LTP.Closed.M3.M3_lower",
+    "LTP.Closed.Barrier.fix_A6",
+    "LTP.Closed.Barrier.cor_fix_A6",
+    "LTP.Closed.Barrier.fix_A6_mix",
+    "LTP.Closed.Barrier.cor_fix_A6_mix",
+    "LTP.Closed.Barrier.fix_A7",
+    "LTP.Closed.Barrier.cor_fix_A7",
+    "LTP.Closed.Barrier.all_A5_r0",
+    "LTP.Closed.Barrier.cor_A5_r0",
+    "LTP.Closed.Barrier.all_A5_r1",
+    "LTP.Closed.Barrier.cor_A5_r1",
+    "LTP.Closed.Barrier.all_A6_r0",
+    "LTP.Closed.Barrier.cor_A6_r0",
+    "LTP.Closed.Barrier.all_A6_r1",
+    "LTP.Closed.Barrier.cor_A6_r1",
+    "LTP.Closed.Barrier.all_A6_mix_r2",
+    "LTP.Closed.Barrier.cor_A6_mix_r2",
+    "LTP.Closed.Barrier.all_A7_r1",
+    "LTP.Closed.Barrier.cor_A7_r1"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
